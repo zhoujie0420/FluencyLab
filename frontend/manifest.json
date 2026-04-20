@@ -1,0 +1,59 @@
+{
+  "name": "语言学习平台",
+  "appid": "__UNI__LANGUAGE_LEARNING",
+  "description": "基于新概念英语教材的语言学习平台",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true,
+    "splashscreen": {
+      "alwaysShowBeforeRender": true,
+      "waiting": true,
+      "autoclose": true,
+      "delay": 0
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "enhance": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "permission": {
+      "scope.record": {
+        "desc": "用于语音对话功能，录制您的英语发音"
+      }
+    },
+    "requiredPrivateInfos": []
+  },
+  "h5": {
+    "title": "语言学习平台",
+    "router": {
+      "mode": "hash",
+      "base": "/"
+    },
+    "devServer": {
+      "port": 8080,
+      "proxy": {
+        "/api": {
+          "target": "http://localhost:8081",
+          "changeOrigin": true
+        },
+        "/ws": {
+          "target": "ws://localhost:8081",
+          "ws": true
+        }
+      }
+    },
+    "optimization": {
+      "treeShaking": {
+        "enable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "课程列表"
+      }
+    },
+    {
+      "path": "pages/lessons/lessons",
+      "style": {
+        "navigationBarTitleText": "课文列表"
+      }
+    },
+    {
+      "path": "pages/lesson-detail/lesson-detail",
+      "style": {
+        "navigationBarTitleText": "课文详情"
+      }
+    },
+    {
+      "path": "pages/voice-chat/voice-chat",
+      "style": {
+        "navigationBarTitleText": "语音对话"
+      }
+    },
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/profile/profile",
+      "style": {
+        "navigationBarTitleText": "个人中心"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "语言学习平台",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f8f8f8"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#007AFF",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tab-icons/home.png",
+        "selectedIconPath": "static/tab-icons/home-active.png"
+      },
+      {
+        "pagePath": "pages/voice-chat/voice-chat",
+        "text": "语音对话",
+        "iconPath": "static/tab-icons/voice.png",
+        "selectedIconPath": "static/tab-icons/voice-active.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "个人中心",
+        "iconPath": "static/tab-icons/profile.png",
+        "selectedIconPath": "static/tab-icons/profile-active.png"
+      }
+    ]
+  }
+}
